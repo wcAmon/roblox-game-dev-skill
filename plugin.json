@@ -1,0 +1,10 @@
+{
+  "name": "roblox-dev",
+  "displayName": "Roblox Game Development",
+  "description": "Skill for developing Roblox games using Studio MCP, based on real-world migration and development experience",
+  "version": "1.0.0",
+  "author": {
+    "name": "wei-ciaowu"
+  },
+  "skills": "./skills/"
+}
